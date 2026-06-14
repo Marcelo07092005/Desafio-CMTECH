@@ -34,6 +34,22 @@ Como incluir tratamento de exceção?
 
 Você terá um total de 4 dias para implementar a solução. Não se preocupe com layout. O importante é o domínio das questões técnicas levantadas. Boa sorte! :)
 
+## Dificuldades Encotradas
+
+Não possuo conhecimento em PHP, o que impossibilitou a conclusão do desafio. Consegui criar a estrutura do banco de dados com as tabelas contatos e usuarios no MySQL e o restante foi feito com ajuda da IA, porém não consegui executar o código.
+
+## Respostas 
+O que você faria para melhorá-lo?
+Validação dos dados dos contatos antes de salvar no banco de dados.
+
+Como fazer uma alteração para incluir uma exclusão lógica nesse modelo?
+Adicionaria um campo ativo na tabela de contatos. Em vez de deletar o registro com DELETE, apenas atualizaria esse campo de 1 para 0 com um UPDATE. Assim o dado continua no banco mas não aparece para o usuário.
+
+Quais padrões de projetos você identifica nesse projeto e quais você poderia implementar?
+Não tenho conhecimento dos padrões de projeto para responder.
+
+Como incluir tratamento de exceção?
+Não tenho conhecimento sobre o assunto.
 
  
 ## 🚀 CLT
